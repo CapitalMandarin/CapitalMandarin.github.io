@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- The 天下汇友 name seal from SealStamp, lettered for tab sizes.
+       Read down the right column first, then the left. -->
+  <g transform="rotate(-3 32 32)">
+    <rect x="2" y="2" width="60" height="60" rx="3" fill="#c8102e"/>
+    <g fill="none" stroke="#fdfcf9" stroke-width="3.4" stroke-linecap="square" stroke-linejoin="round">
+      <!-- 天 -->
+      <path d="M37 10h16 M35 17h21 M46 11c0 8-2 13-11 17 M46 18c2 4 5 7 10 10"/>
+      <!-- 下 -->
+      <path d="M35 37h21 M44 38v17 M48 43l6 5"/>
+      <!-- 汇 -->
+      <path d="m9 10 3 2 m-4 5 3 2 m-3 8 5-5 M28 10H17v17h12"/>
+      <!-- 友 -->
+      <path d="M8 39h21 M18 35c-1 8-4 14-10 19 M16 44h11c-2 6-6 9-12 12 M18 47c3 4 6 6 11 8"/>
+    </g>
+  </g>
+</svg>
